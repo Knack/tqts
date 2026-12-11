@@ -1,0 +1,1 @@
+Créditos: [niimbluelib](https://github.com/MultiMote/niimbluelib) (MIT, © 2024 MultiMote) · [Barlow Condensed](https://github.com/jpt/barlow) (SIL OFL 1.1) · [Material Icons](https://github.com/google/material-design-icons) (Apache 2.0, © Google)
