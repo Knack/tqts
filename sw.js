@@ -1,7 +1,7 @@
 // Guarda una copia de la app para que funcione sin conexión.
 // Con conexión siempre pide la versión más reciente; sin ella, usa la copia.
-const CACHE = 'etiquetas-v1';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const CACHE = 'etiquetas-v2';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './ms.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
